@@ -1,0 +1,10 @@
+fastapi>=0.110.0
+uvicorn>=0.28.0
+crewai>=0.100.0
+crewai-tools>=0.30.0
+google-genai>=0.1.0
+pydantic>=2.0.0
+pandas>=2.0.0
+pypdf>=4.0.0
+ddgs>=0.1.0
+litellm>=1.50.0
